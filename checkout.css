@@ -1,0 +1,138 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root{
+  --topbar:#66b3ff;      /* แถบบน */
+  --bg:#cfe7ff;         /* พื้นหลังโดยรวม (อ่อนกว่าในภาพ) */
+  --card:#ffffff;
+  --head:#bdbdbd;       /* หัวการ์ดเทา */
+  --text:#0b0b0b;
+}
+*{
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Top bar */
+.topbar{
+  position: fixed;     /* ติดขอบบน */
+  top: 0;
+  left: 0;
+  right: 0;
+  height:72px;
+  background:var(--topbar);
+  display:flex;
+  align-items:center;
+  padding:0 18px;
+  box-shadow: inset 0 -1px rgba(0,0,0,0.05);
+  z-index: 1000;       /* ให้ขึ้นมาด้านหน้า */
+}
+.topbar .back{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:var(--text);
+}
+.topbar .arrow{ transform:translateX(-2px); }
+.topbar .back-text{
+  font-weight:700;
+  font-size:20px;
+  color:#fff;
+  text-shadow: 0 1px rgba(0,0,0,0.08);
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #90c7ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;   /* แก้จาก height เป็น min-height */
+  overflow-y: auto;    /* เพิ่มให้เลื่อนเมื่อเกิน */
+}
+
+.form-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  animation: fadeInUp 1s ease;
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #000;
+  position: relative;
+}
+
+.form-container h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #90c7ff;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  
+  padding: 12px 40px 12px 1px;
+  border: none;
+  background: #e9e9e9;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-group i {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #444;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background: #90c7ff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background: #5aa8ff;
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,57 @@
+
+
+ <!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าซื้อสินค้า</title>
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+ <div class="topbar">
+    <a class="back" href="index.html">
+      <svg class="arrow" viewBox="0 0 24 24" width="36" height="36" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="back-text">กลับหน้าแรก</span>
+    </a>
+  </div>
+
+    <div class="product-box">
+      <div class="product-image">
+        <img src="m1/มาการองรวม.jpg" alt="">
+    </div>
+
+      <div class="product-info">
+        <h2>มาการอง มิกส์เบอร์รี่</h2>
+        <p>มีลักษณะเป็นคุกกี้กลมเล็ก ๆ สองฝาครอบด้วยไส้ตรงกลาง ตัวเปลือกจะกรอบนอกนุ่มใน</p>
+        <h3>฿60</h3>
+        <p><strong>สั่งซื้อตอนนี้ – ส่งตรงถึงบ้านคุณ!</strong></p>
+        <ul>
+          <li>เลือกแพ็กเกจที่คุณชอบ: 6 ชิ้น / 12 ชิ้น / 24 ชิ้น</li>
+          <li>ฟรี! แพ็กเกจของขวัญสวย ๆ สำหรับคนพิเศษ</li>
+          <li>ช่องทางสั่งซื้อ: โทร / Line / Facebook Messenger</li>
+        </ul>
+
+        
+
+       <div class="actions">
+        <form action="cart.php" method="get">
+          <input type="hidden" name="add" value="1">
+          <input type="hidden" id="qty_input" name="quantity" value="1">
+          <button type="submit" class="btn-cart">เพิ่มไปยังรถเข็น</button>
+        </form>
+
+          <a href="index.html" class="btn-buy">ดูสินค้าอื่น ๆ</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+</body>
+</html>
